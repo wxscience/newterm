@@ -2,16 +2,16 @@
 
 A native Swift terminal for Apple silicon Macs. Run zsh in tabs or split panes, open a live Markdown preview by clicking a filename, and ask Codex about an error without leaving your prompt. Each pane has its own sidebar. The terminal works without an AI account.
 
-[Download the Mac app](https://github.com/wxscience/newterm/releases/download/v2.0.0/NewTerm-2.0.0-arm64.zip) · [Get the full source](https://github.com/wxscience/newterm/releases/download/v2.0.0/NewTerm-2.0.0-source.tar.gz) · [Release notes and checksums](https://github.com/wxscience/newterm/releases/tag/v2.0.0)
+[Download the notarized Mac app](https://github.com/wxscience/newterm/releases/download/v2.0.0/NewTerm-2.0.0-arm64-notarized.zip) · [Get the full source](https://github.com/wxscience/newterm/releases/download/v2.0.0/NewTerm-2.0.0-source.tar.gz) · [Release notes and checksums](https://github.com/wxscience/newterm/releases/tag/v2.0.0)
 
-**NewTerm 2.0.0 requires macOS 14 or later on Apple silicon.** No Developer ID signature or Apple notarization. macOS may block the download on first launch. The ad hoc signature provides no developer identity. Review [Apple’s guidance on opening apps safely](https://support.apple.com/en-us/102445) or [build from source](#build-from-source).
+**NewTerm 2.0.0 requires macOS 14 or later on Apple silicon.** The recommended ZIP is signed with Developer ID and includes Apple’s notarization ticket. You can also [build from source](#build-from-source).
 
 ![NewTerm in Overdrive showing a sample zsh permission error and a suggested command awaiting approval](Docs/NewTerm.png)
 
 ## Get started
 
-1. Download the ZIP. To check it, compare the output of `shasum -a 256 NewTerm-2.0.0-arm64.zip` with `SHA256SUMS.txt` on the release page.
-2. Unzip it, drag **NewTerm.app** into Applications, and open it if you trust the build. The fonts are private to the app.
+1. Download the [notarized ZIP](https://github.com/wxscience/newterm/releases/download/v2.0.0/NewTerm-2.0.0-arm64-notarized.zip). To verify it, save the [matching checksum](https://github.com/wxscience/newterm/releases/download/v2.0.0/NewTerm-2.0.0-arm64-notarized.zip.sha256) in the same folder and run `shasum -a 256 -c NewTerm-2.0.0-arm64-notarized.zip.sha256` there.
+2. Unzip it, drag **NewTerm.app** into Applications and open it. If macOS blocked the original ad hoc build, quit NewTerm and replace that copy with the notarized app. The fonts are private to the app.
 3. The first window opens a login zsh in your home folder. Try **⌘P** to find an action, **⌘D** to split the window, or **⌘2** to browse files. Click **Overdrive** in the bottom bar to try Ion Blue, Blackout and the other presets.
 
 **Before asking Codex** review the Recent output toggle. It starts on in each new pane. [See what gets shared](#asking-codex).
