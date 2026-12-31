@@ -1,0 +1,15 @@
+.build/
+.swiftpm/
+.DS_Store
+dist/
+Backups/
+*.app/
+*.dSYM/
+*.xcuserstate
+xcuserdata/
+.env
+.env.*
+*.p12
+*.pem
+*.key
+*.mobileprovision
